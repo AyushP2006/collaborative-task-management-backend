@@ -23,6 +23,14 @@ const protect = require("./middleware/authMiddleware");
 
 const app = express();
 
+// Health check route
+app.get("/health", (req, res) => {
+  res.status(200).json({
+    success: true,
+    message: "Server is healthy",
+  });
+});
+
 
 morgan.token("message", (req, res) => {
     return `${req.method} ${req.originalUrl} ${res.statusCode}`;
