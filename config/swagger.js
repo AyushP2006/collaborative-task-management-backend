@@ -11,10 +11,14 @@ const options = {
         },
 
         servers: [
-            {
-                url: "http://localhost:5000/api/v1",
-                description: "Development server",
+           {
+               url: "https://collaborative-task-management-backend.onrender.com/api/v1",
+               description: "Production server (Render)",
             },
+            {
+               url: "http://localhost:5000/api/v1",
+               description: "Development server (Local)",
+             },
         ],
 
         components: {
